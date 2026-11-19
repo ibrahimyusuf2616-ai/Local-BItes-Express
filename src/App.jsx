@@ -13,7 +13,6 @@ function App() {
       <FoodSection />
       <Catering /> 
       <Footer />
-      <h1>Local Bites Express</h1>
     </div>
   );
 }

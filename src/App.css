@@ -1,3 +1,20 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: 'Inria Serif', serif;
+  background-color: #FFFDF6;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
 nav {
   display: flex;
   flex-direction: row;
@@ -6,6 +23,7 @@ nav {
   background-color: #FFFDF6;
   height: 108px;
   padding: 0 28px;
+  position: relative;
 }
 
 .logo {
@@ -68,19 +86,45 @@ nav {
   font-size: 24px;
   line-height: 29px;
   color: #FFFDF6;
+  text-decoration: none;
 }
 
 .order-btn:hover {
   background: #e8901a;
 }
 
+.nav-actions {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
 
+.menu-toggle {
+  display: none;
+  flex-direction: column;
+  justify-content: center;
+  gap: 5px;
+  width: 44px;
+  height: 44px;
+  padding: 10px;
+  background: transparent;
+  border: 1px solid #E5E0D8;
+  border-radius: 10px;
+  cursor: pointer;
+}
 
-/* Hero Section */
+.menu-toggle span {
+  display: block;
+  width: 100%;
+  height: 2px;
+  background: #000000;
+  border-radius: 2px;
+}
+
 .hero {
   width: 100%;
   min-height: 566px;
-  background: linear-gradient(269.89deg, rgba(0, 0, 0, 0.5) 99.89%, rgba(0, 0, 0, 0.25) 99.9%), url('/images/samosashero.jpg');
+  background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url('/images/samosashero.jpg');
   background-size: cover;
   background-position: center;
   display: flex;
@@ -91,7 +135,6 @@ nav {
   padding: 40px 40px;
 }
 
-/* Main heading */
 .hero h1 {
   font-family: 'Inria Serif', serif;
   font-weight: 700;
@@ -101,7 +144,6 @@ nav {
   margin-bottom: 20px;
 }
 
-/* Subheading paragraph */
 .hero p {
   font-family: 'Inria Serif', serif;
   font-weight: 700;
@@ -111,7 +153,6 @@ nav {
   margin-bottom: 30px;
 }
 
-/* Buttons row */
 .hero-buttons {
   display: flex;
   flex-direction: row;
@@ -120,7 +161,6 @@ nav {
   margin-bottom: 40px;
 }
 
-/* Order Now button */
 .hero-buttons button {
   font-family: 'Inria Serif', serif;
   font-weight: 700;
@@ -140,7 +180,6 @@ nav {
   background: #e8901a;
 }
 
-/* View Our Menu link */
 .hero-buttons a {
   font-family: 'Inria Serif', serif;
   font-weight: 700;
@@ -160,7 +199,6 @@ nav {
   background: rgba(0, 0, 0, 0.7);
 }
 
-/* Tagline */
 .hero h3 {
   font-family: 'Inria Serif', serif;
   font-weight: 700;
@@ -168,8 +206,6 @@ nav {
   line-height: 58px;
   color: #FF9F1C;
 }
-
-
 
 .menu-section {
   padding: 60px 28px;
@@ -180,7 +216,8 @@ nav {
   font-family: 'Inria Serif', serif;
   font-weight: 700;
   font-size: 40px;
-  color: #000000;
+  color: #FF9F1C;
+  margin-top: 0;
   margin-bottom: 40px;
   text-align: center;
 }
@@ -194,7 +231,9 @@ nav {
 .food-image {
   display: flex;
   flex-direction: column;
-  background-color: #FFFDF6;
+  background-color: #F6EBEB;
+  border-radius: 20px;
+  overflow: hidden;
 }
 
 .food-image img {
@@ -207,10 +246,10 @@ nav {
   display: flex;
   flex-direction: column;
   align-items: flex-start;
-  padding: 15px 12px;
+  padding: 16px;
   gap: 13px;
   background: #F6EBEB;
-  border-radius: 20px;
+  flex-grow: 1;
 }
 
 .food-info h3 {
@@ -241,21 +280,17 @@ nav {
   color: #FFFFFF;
   font-family: 'Inria Serif', serif;
   font-weight: 700;
-  font-size: 40px;
-  line-height: 48px;
-  padding: 0 24px;
+  font-size: 20px;
+  line-height: 24px;
+  padding: 12px 40px;
   border-radius: 16px;
   border: none;
   cursor: pointer;
-  width: 155px;
-  height: 49px;
 }
 
 .food-info button:hover {
   background: #333333;
 }
-
-
 
 .catering-section {
   width: 100%;
@@ -304,7 +339,6 @@ nav {
   background: #f0e8e0;
 }
 
-
 footer {
   width: 100%;
   background: #000000;
@@ -317,16 +351,17 @@ footer {
   display: flex;
   flex-direction: row;
   justify-content: space-between;
+  gap: 40px;
   margin-bottom: 40px;
 }
 
-/* Left side */
 .footer-left h2 {
   font-family: 'Inria Serif', serif;
   font-weight: 700;
   font-size: 48px;
   line-height: 58px;
   color: #FF9F1C;
+  margin-top: 0;
   margin-bottom: 16px;
 }
 
@@ -339,13 +374,13 @@ footer {
   max-width: 582px;
 }
 
-/* Right side */
 .footer-right h2 {
   font-family: 'Inria Serif', serif;
   font-weight: 700;
   font-size: 48px;
   line-height: 58px;
   color: #FF9F1C;
+  margin-top: 0;
   margin-bottom: 16px;
 }
 
@@ -356,16 +391,15 @@ footer {
   line-height: 43px;
   color: #FFFFFF;
   margin-bottom: 8px;
+  overflow-wrap: anywhere;
 }
 
-/* Divider line */
 .footer-line {
   width: 100%;
   border-top: 1px solid #FFFFFF;
   margin-bottom: 40px;
 }
 
-/* Copyright */
 .footer-copy {
   font-family: 'Inria Serif', serif;
   font-weight: 700;
@@ -373,25 +407,87 @@ footer {
   line-height: 43px;
   color: #FFFFFF;
   text-align: center;
+  margin: 0;
 }
 
-@media (max-width: 768px) {
-  nav {
-    flex-direction: column;
-    height: auto;
-    padding: 16px;
-    gap: 16px;
+@media (max-width: 1024px) {
+  .food-container {
+    grid-template-columns: repeat(2, 1fr);
   }
 
   .nav-links {
-    flex-wrap: wrap;
-    justify-content: center;
-    gap: 24px;
-    padding: 0;
+    gap: 32px;
   }
 
   .order-btn {
     padding: 11px 40px;
+  }
+}
+
+@media (max-width: 768px) {
+  nav {
+    flex-direction: row;
+    height: 72px;
+    padding: 0 16px;
+    gap: 0;
+  }
+
+  .logo {
+    width: auto;
+    height: auto;
+    gap: 8px;
+  }
+
+  .logo img {
+    width: 48px;
+    height: 48px;
+  }
+
+  .logo h2 {
+    font-size: 16px;
+    line-height: 20px;
+  }
+
+  .order-btn {
+    padding: 8px 16px;
+    font-size: 14px;
+    line-height: 18px;
+    border-radius: 20px;
+  }
+
+  .menu-toggle {
+    display: flex;
+  }
+
+  .nav-links {
+    display: none;
+    position: absolute;
+    top: 72px;
+    left: 0;
+    right: 0;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0;
+    padding: 8px 16px 16px;
+    background: #FFFDF6;
+    border-bottom: 1px solid #E5E0D8;
+    z-index: 100;
+  }
+
+  .nav-links.open {
+    display: flex;
+  }
+
+  .nav-links a {
+    width: 100%;
+    padding: 14px 0;
+    font-size: 18px;
+    border-bottom: 1px solid #F0EBE3;
+  }
+
+  .hero {
+    min-height: auto;
+    padding: 48px 20px;
   }
 
   .hero h1 {
@@ -407,13 +503,15 @@ footer {
   .hero-buttons {
     flex-direction: column;
     align-items: center;
+    gap: 16px;
   }
 
   .hero-buttons button,
   .hero-buttons a {
     font-size: 22px;
-    padding: 20px 40px;
-    min-width: 220px;
+    line-height: 28px;
+    padding: 18px 40px;
+    min-width: 240px;
   }
 
   .hero h3 {
@@ -421,8 +519,31 @@ footer {
     line-height: 34px;
   }
 
+  .menu-section {
+    padding: 40px 16px;
+  }
+
+  .menu-section h2 {
+    font-size: 32px;
+    margin-bottom: 24px;
+  }
+
   .food-container {
     grid-template-columns: 1fr;
+    gap: 24px;
+  }
+
+  .food-image img {
+    height: 220px;
+  }
+
+  .food-info button {
+    font-size: 18px;
+    padding: 10px 32px;
+  }
+
+  .catering-section {
+    padding: 40px 20px;
   }
 
   .catering-section h2 {
@@ -430,15 +551,40 @@ footer {
     line-height: 40px;
   }
 
+  .catering-section p {
+    font-size: 18px;
+    line-height: 26px;
+  }
+
+  .catering-btn {
+    font-size: 20px;
+    line-height: 26px;
+    padding: 16px 32px;
+  }
+
+  footer {
+    padding: 40px 20px;
+  }
+
   .footer-container {
     flex-direction: column;
     gap: 32px;
   }
 
+  .footer-left h2,
+  .footer-right h2 {
+    font-size: 32px;
+    line-height: 40px;
+  }
+
   .footer-left p,
-  .footer-right p,
-  .footer-copy {
-    font-size: 22px;
+  .footer-right p {
+    font-size: 20px;
     line-height: 28px;
+  }
+
+  .footer-copy {
+    font-size: 16px;
+    line-height: 24px;
   }
 }
