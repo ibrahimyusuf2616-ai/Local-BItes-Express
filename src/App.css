@@ -1,3 +1,5 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap');
+
 *,
 *::before,
 *::after {
@@ -6,7 +8,7 @@
 
 body {
   margin: 0;
-  font-family: 'Inria Serif', serif;
+  font-family: 'Poppins', sans-serif;
   background-color: #FFFDF6;
 }
 
@@ -41,7 +43,7 @@ nav {
 }
 
 .logo h2 {
-  font-family: 'Inria Serif', serif;
+  font-family: 'Poppins', sans-serif;
   font-weight: 700;
   font-size: 20px;
   line-height: 24px;
@@ -58,7 +60,7 @@ nav {
 }
 
 .nav-links a {
-  font-family: 'Inria Serif', serif;
+  font-family: 'Poppins', sans-serif;
   font-weight: 700;
   font-size: 20px;
   line-height: 24px;
@@ -81,12 +83,14 @@ nav {
   border-radius: 25px;
   border: none;
   cursor: pointer;
-  font-family: 'Inria Serif', serif;
+  font-family: 'Poppins', sans-serif;
   font-weight: 700;
   font-size: 24px;
   line-height: 29px;
   color: #FFFDF6;
   text-decoration: none;
+  white-space: nowrap;
+  flex-shrink: 0;
 }
 
 .order-btn:hover {
@@ -97,6 +101,7 @@ nav {
   display: flex;
   align-items: center;
   gap: 12px;
+  flex-shrink: 0;
 }
 
 .menu-toggle {
@@ -136,7 +141,7 @@ nav {
 }
 
 .hero h1 {
-  font-family: 'Inria Serif', serif;
+  font-family: 'Poppins', sans-serif;
   font-weight: 700;
   font-size: 64px;
   line-height: 77px;
@@ -145,7 +150,7 @@ nav {
 }
 
 .hero p {
-  font-family: 'Inria Serif', serif;
+  font-family: 'Poppins', sans-serif;
   font-weight: 700;
   font-size: 25px;
   line-height: 30px;
@@ -162,7 +167,7 @@ nav {
 }
 
 .hero-buttons button {
-  font-family: 'Inria Serif', serif;
+  font-family: 'Poppins', sans-serif;
   font-weight: 700;
   font-size: 32px;
   line-height: 38px;
@@ -181,7 +186,7 @@ nav {
 }
 
 .hero-buttons a {
-  font-family: 'Inria Serif', serif;
+  font-family: 'Poppins', sans-serif;
   font-weight: 700;
   font-size: 32px;
   line-height: 38px;
@@ -200,7 +205,7 @@ nav {
 }
 
 .hero h3 {
-  font-family: 'Inria Serif', serif;
+  font-family: 'Poppins', sans-serif;
   font-weight: 700;
   font-size: 48px;
   line-height: 58px;
@@ -213,7 +218,7 @@ nav {
 }
 
 .menu-section h2 {
-  font-family: 'Inria Serif', serif;
+  font-family: 'Poppins', sans-serif;
   font-weight: 700;
   font-size: 40px;
   color: #FF9F1C;
@@ -253,7 +258,7 @@ nav {
 }
 
 .food-info h3 {
-  font-family: 'Inria Serif', serif;
+  font-family: 'Poppins', sans-serif;
   font-weight: 700;
   font-size: 20px;
   color: #000000;
@@ -261,14 +266,14 @@ nav {
 }
 
 .food-info p {
-  font-family: 'Inria Serif', serif;
+  font-family: 'Poppins', sans-serif;
   font-size: 16px;
   color: #000000;
   margin: 0;
 }
 
 .food-info .price {
-  font-family: 'Inria Serif', serif;
+  font-family: 'Poppins', sans-serif;
   font-weight: 700;
   font-size: 18px;
   color: #FF9F1C;
@@ -278,7 +283,7 @@ nav {
 .food-info button {
   background: #000000;
   color: #FFFFFF;
-  font-family: 'Inria Serif', serif;
+  font-family: 'Poppins', sans-serif;
   font-weight: 700;
   font-size: 20px;
   line-height: 24px;
@@ -303,7 +308,7 @@ nav {
 }
 
 .catering-section h2 {
-  font-family: 'Inria Serif', serif;
+  font-family: 'Poppins', sans-serif;
   font-weight: 700;
   font-size: 48px;
   line-height: 58px;
@@ -313,7 +318,7 @@ nav {
 }
 
 .catering-section p {
-  font-family: 'Inria Serif', serif;
+  font-family: 'Poppins', sans-serif;
   font-weight: 700;
   font-size: 24px;
   line-height: 29px;
@@ -327,7 +332,7 @@ nav {
   border-radius: 50px;
   border: none;
   cursor: pointer;
-  font-family: 'Inria Serif', serif;
+  font-family: 'Poppins', sans-serif;
   font-weight: 700;
   font-size: 32px;
   line-height: 38px;
@@ -356,7 +361,7 @@ footer {
 }
 
 .footer-left h2 {
-  font-family: 'Inria Serif', serif;
+  font-family: 'Poppins', sans-serif;
   font-weight: 700;
   font-size: 48px;
   line-height: 58px;
@@ -366,7 +371,7 @@ footer {
 }
 
 .footer-left p {
-  font-family: 'Inria Serif', serif;
+  font-family: 'Poppins', sans-serif;
   font-weight: 700;
   font-size: 32px;
   line-height: 38px;
@@ -375,7 +380,7 @@ footer {
 }
 
 .footer-right h2 {
-  font-family: 'Inria Serif', serif;
+  font-family: 'Poppins', sans-serif;
   font-weight: 700;
   font-size: 48px;
   line-height: 58px;
@@ -385,7 +390,7 @@ footer {
 }
 
 .footer-right p {
-  font-family: 'Inria Serif', serif;
+  font-family: 'Poppins', sans-serif;
   font-weight: 700;
   font-size: 36px;
   line-height: 43px;
@@ -401,7 +406,7 @@ footer {
 }
 
 .footer-copy {
-  font-family: 'Inria Serif', serif;
+  font-family: 'Poppins', sans-serif;
   font-weight: 700;
   font-size: 36px;
   line-height: 43px;
@@ -586,5 +591,343 @@ footer {
   .footer-copy {
     font-size: 16px;
     line-height: 24px;
+  }
+}
+
+input,
+textarea,
+button {
+  font-family: 'Poppins', sans-serif;
+}
+
+.qty-control {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.qty-control button,
+.food-info .qty-control button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  padding: 0;
+  border: none;
+  border-radius: 50%;
+  background: #000000;
+  color: #FFFFFF;
+  font-family: 'Poppins', sans-serif;
+  font-weight: 600;
+  font-size: 22px;
+  line-height: 1;
+  cursor: pointer;
+}
+
+.qty-control button:hover,
+.food-info .qty-control button:hover {
+  background: #333333;
+}
+
+.qty-control button:disabled,
+.food-info .qty-control button:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+.qty-value {
+  min-width: 24px;
+  text-align: center;
+  font-weight: 600;
+  font-size: 18px;
+  color: #000000;
+}
+
+.has-cart-bar footer {
+  padding-bottom: 120px;
+}
+
+.cart-bar {
+  position: fixed;
+  left: 16px;
+  right: 16px;
+  bottom: calc(16px + env(safe-area-inset-bottom));
+  max-width: 520px;
+  margin: 0 auto;
+  z-index: 200;
+  padding: 16px 20px;
+  background: #000000;
+  color: #FFFDF6;
+  border: none;
+  border-radius: 16px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.25);
+  font-family: 'Poppins', sans-serif;
+  font-weight: 600;
+  font-size: 16px;
+  line-height: 22px;
+  text-align: center;
+  cursor: pointer;
+}
+
+.cart-bar:hover {
+  background: #222222;
+}
+
+.cart-bar-action {
+  color: #FF9F1C;
+  white-space: nowrap;
+}
+
+.cart-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 300;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 16px;
+  background: rgba(0, 0, 0, 0.5);
+}
+
+.cart-sheet {
+  width: 100%;
+  max-width: 520px;
+  max-height: 90vh;
+  overflow-y: auto;
+  padding: 24px;
+  background: #FFFDF6;
+  border-radius: 20px;
+  font-family: 'Poppins', sans-serif;
+  color: #000000;
+}
+
+.cart-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 8px;
+}
+
+.cart-header h2 {
+  margin: 0;
+  font-size: 22px;
+  font-weight: 700;
+}
+
+.cart-close {
+  width: 40px;
+  height: 40px;
+  border: 1px solid #E5E0D8;
+  border-radius: 50%;
+  background: transparent;
+  font-size: 24px;
+  line-height: 1;
+  color: #000000;
+  cursor: pointer;
+}
+
+.cart-empty {
+  padding: 24px 0;
+  text-align: center;
+  color: #6B6B6B;
+}
+
+.cart-lines {
+  list-style: none;
+  margin: 0 0 16px;
+  padding: 0;
+}
+
+.cart-line {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px 0;
+  border-bottom: 1px solid #F0EBE3;
+}
+
+.cart-line-info {
+  flex: 1;
+  min-width: 0;
+}
+
+.cart-line-name {
+  margin: 0;
+  font-weight: 600;
+  font-size: 16px;
+}
+
+.cart-line-unit {
+  margin: 4px 0 0;
+  font-size: 14px;
+  color: #6B6B6B;
+}
+
+.cart-line .qty-control {
+  gap: 8px;
+}
+
+.cart-line .qty-control button {
+  width: 32px;
+  height: 32px;
+  font-size: 18px;
+}
+
+.cart-line .qty-value {
+  font-size: 16px;
+}
+
+.cart-line-total {
+  min-width: 76px;
+  margin: 0;
+  text-align: right;
+  font-weight: 600;
+}
+
+.cart-total {
+  display: flex;
+  justify-content: space-between;
+  margin: 0 0 6px;
+  font-size: 18px;
+  font-weight: 700;
+}
+
+.cart-delivery-info {
+  margin: 0 0 20px;
+  font-size: 14px;
+  color: #6B6B6B;
+}
+
+.fulfilment {
+  margin: 0 0 20px;
+  padding: 0;
+  border: none;
+}
+
+.fulfilment legend {
+  margin-bottom: 8px;
+  padding: 0;
+  font-weight: 600;
+  font-size: 16px;
+}
+
+.fulfilment-options {
+  display: flex;
+  gap: 12px;
+}
+
+.fulfilment-option {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 12px;
+  border: 2px solid #E5E0D8;
+  border-radius: 12px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.fulfilment-option.selected {
+  border-color: #FF9F1C;
+  background: #FFF4E5;
+}
+
+.fulfilment-option input {
+  margin: 0;
+  accent-color: #FF9F1C;
+}
+
+.form-field {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  margin-bottom: 16px;
+}
+
+.form-field label {
+  font-weight: 600;
+  font-size: 14px;
+}
+
+.optional-label {
+  font-weight: 400;
+  color: #6B6B6B;
+}
+
+.form-field input,
+.form-field textarea {
+  width: 100%;
+  padding: 12px 14px;
+  border: 1px solid #D9D3CA;
+  border-radius: 12px;
+  background: #FFFFFF;
+  color: #000000;
+  font-family: 'Poppins', sans-serif;
+  font-size: 16px;
+}
+
+.form-field textarea {
+  resize: vertical;
+  min-height: 72px;
+}
+
+.form-field input:focus,
+.form-field textarea:focus {
+  outline: 2px solid #FF9F1C;
+  outline-offset: 1px;
+  border-color: #FF9F1C;
+}
+
+.form-field.has-error input,
+.form-field.has-error textarea {
+  border-color: #C62828;
+}
+
+.field-error,
+.form-summary-error {
+  margin: 0;
+  font-size: 14px;
+  color: #C62828;
+}
+
+.form-summary-error {
+  margin-bottom: 12px;
+}
+
+.send-order-btn {
+  width: 100%;
+  padding: 16px;
+  border: none;
+  border-radius: 16px;
+  background: #177A40;
+  color: #FFFFFF;
+  font-family: 'Poppins', sans-serif;
+  font-weight: 700;
+  font-size: 18px;
+  cursor: pointer;
+}
+
+.send-order-btn:hover {
+  background: #12632F;
+}
+
+@media (max-width: 768px) {
+  .cart-backdrop {
+    align-items: flex-end;
+    padding: 0;
+  }
+
+  .cart-sheet {
+    max-width: none;
+    max-height: 90dvh;
+    border-radius: 20px 20px 0 0;
+    padding: 20px 16px calc(20px + env(safe-area-inset-bottom));
+  }
+
+  .has-cart-bar footer {
+    padding-bottom: 110px;
   }
 }

@@ -1,4 +1,8 @@
 import { useState } from 'react';
+import { BUSINESS_NAME } from '../config';
+import { buildWhatsAppUrl } from '../utils/order';
+
+const ORDER_NOW_URL = buildWhatsAppUrl('Hi, I want to place an order');
 
 function Navbar() {
     const [menuOpen, setMenuOpen] = useState(false);
@@ -8,8 +12,8 @@ function Navbar() {
     return (
         <nav>
             <div className="logo">
-                <img src="/images/logo.png" alt="Local Bites Express Logo" />
-                <h2>Local Bites Express</h2>
+                <img src="/images/logo.png" alt={`${BUSINESS_NAME} logo`} />
+                <h2>{BUSINESS_NAME}</h2>
             </div>
 
             <div className={menuOpen ? 'nav-links open' : 'nav-links'}>
@@ -21,7 +25,7 @@ function Navbar() {
 
             <div className="nav-actions">
                 <a
-                    href="https://wa.me/2349163773774?text=Hi%2C%20I%20want%20to%20place%20an%20order"
+                    href={ORDER_NOW_URL}
                     target="_blank"
                     rel="noopener noreferrer"
                     className="order-btn"
