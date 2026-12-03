@@ -18,7 +18,7 @@ function Navbar() {
 
             <div className={menuOpen ? 'nav-links open' : 'nav-links'}>
                 <a href="#home" onClick={closeMenu}>Home</a>
-                <a href="#about" onClick={closeMenu}>About</a>
+                <a href="#how-to-order" onClick={closeMenu}>How to order</a>
                 <a href="#menu" onClick={closeMenu}>Menu</a>
                 <a href="#contact" onClick={closeMenu}>Contact</a>
             </div>

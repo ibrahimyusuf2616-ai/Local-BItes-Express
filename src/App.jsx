@@ -2,6 +2,7 @@ import { useCallback, useMemo, useState } from 'react';
 import './App.css';
 import Navbar from './components/Navbar';
 import Hero from './components/Hero';
+import HowToOrder from './components/HowToOrder';
 import FoodSection from './components/FoodSection';
 import Catering from './components/Catering';
 import Footer from './components/Footer';
@@ -69,6 +70,7 @@ function App() {
     <div className={itemCount > 0 ? 'has-cart-bar' : undefined}>
       <Navbar />
       <Hero />
+      <HowToOrder />
       <FoodSection cart={cart} onIncrease={increaseItem} onDecrease={decreaseItem} />
       <Catering />
       <Footer />
